@@ -19,6 +19,6 @@ class UserRenderer extends Renderer
 }
 ```
 
-It will load the following views : `index.blade.php`, `show.blade.php`, `edit.blade.php` into the `users` folder.
+It will load the following views : `index.blade.php`, `show.blade.php`, `create.blade.php`, `edit.blade.php` into the `users` folder.
 
 Also, you can customize the handlers, check the `WhiteFrame\Helloquent\Renderer` class source.
