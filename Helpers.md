@@ -1,4 +1,4 @@
-`getColumns()`
+##### `getColumns()`
 
 Get the columns of your eloquent model.
 
@@ -6,7 +6,7 @@ Get the columns of your eloquent model.
 $userColumns = $user->getColumns($tablePrefix = false);
 ```
 
-`isNullableColumn()`
+#### `isNullableColumn()`
 
 Check if the eloquent model column could be null.
 
