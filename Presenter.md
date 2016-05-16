@@ -14,7 +14,7 @@ Add a `protected property` called `$presenter` into your model (eg `User.php`) :
 protected $presenter = 'Path\To\UserPresenter';
 ```
 
-And create your presenter :
+And create your `UserPresenter.php` :
 
 ```php
 use WhiteFrame\Helloquent\Presenter;
