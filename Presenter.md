@@ -33,3 +33,5 @@ public function last_name()
     return strtoupper($this->entity->last_name);
 }
 ```
+
+More informations into the [Laracasts/Presenter](https://github.com/laracasts/Presenter)
