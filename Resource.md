@@ -1,9 +1,17 @@
-Map the eloquent model into an http endpoint.
+Map the controller to your eloquent Model.
 
 ## Implementation (`User` example)
 
-Add a `protected property` called `$endpoint` into your model (eg `User.php`) :
+Add a `protected property` called `$controller` into your model (eg `User.php`) :
 
 ```php
-protected $endpoint = 'user'; // This will map to http://www.my_app.com/user
+protected $controller = 'Path\To\UserController';
+```
+
+## Access
+
+The controller will be accessed by :
+
+```php
+$user->controller
 ```
